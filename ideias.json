@@ -24,5 +24,37 @@
     "The call describes the problem, not the solution. Participants propose approaches, and the selected solutions are tested for up to 12 months, extendable by another 12."
    ]
   }
+ },
+ {
+  "id": 2,
+  "tema": "Inovação no mundo",
+  "titulo": "Inovar também é função do Estado",
+  "texto": "Em 2019, ministros de 40 países, o Brasil entre eles, adotaram uma declaração da OCDE sobre inovação no setor público. São cinco princípios, da formação de servidores às novas parcerias.",
+  "fontes": [
+   {
+    "autor": "Rebecca Santos",
+    "obra": "It’s official: the OECD Declaration on Public Sector Innovation was adopted today",
+    "veiculo": "OPSI/OCDE, 22/05/2019",
+    "url": "https://oecd-opsi.org/its-official-the-oecd-declaration-on-public-sector-adopted-today/"
+   },
+   {
+    "autor": "OCDE",
+    "obra": "Declaration on Public Sector Innovation",
+    "veiculo": "C/MIN(2019)6/FINAL",
+    "url": "https://one.oecd.org/document/C/MIN(2019)6/FINAL/en/pdf"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "L’innovation dans le monde",
+    "Innover est aussi une mission de l’État",
+    "En 2019, les ministres de 40 pays, dont le Brésil, ont adopté une déclaration de l’OCDE sur l’innovation dans le secteur public. Elle compte cinq principes, de la formation des agents aux nouveaux partenariats."
+   ],
+   "en": [
+    "Innovation around the world",
+    "Innovating is also the State’s job",
+    "In 2019, ministers from 40 countries, Brazil among them, adopted an OECD declaration on public sector innovation. It has five principles, from training public servants to new partnerships."
+   ]
+  }
  }
 ]
