@@ -1,0 +1,28 @@
+[
+ {
+  "id": 1,
+  "tema": "Compras de inovação",
+  "titulo": "O governo pode testar antes de comprar",
+  "texto": "O edital descreve o problema, não a solução. Quem participa propõe caminhos, e as soluções escolhidas são testadas por até 12 meses, prorrogáveis por mais 12.",
+  "fontes": [
+   {
+    "autor": "Presidência da República",
+    "obra": "Lei Complementar nº 182/2021, arts. 12 a 14",
+    "veiculo": "planalto.gov.br",
+    "url": "https://planalto.gov.br/ccivil_03/LEIS/LCP/Lcp182.htm"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Achats d’innovation",
+    "L’État peut tester avant d’acheter",
+    "L’appel décrit le problème, pas la solution. Les participants proposent des pistes, et les solutions retenues sont testées pendant 12 mois au plus, renouvelables pour 12 mois."
+   ],
+   "en": [
+    "Innovation procurement",
+    "Government can test before it buys",
+    "The call describes the problem, not the solution. Participants propose approaches, and the selected solutions are tested for up to 12 months, extendable by another 12."
+   ]
+  }
+ }
+]
