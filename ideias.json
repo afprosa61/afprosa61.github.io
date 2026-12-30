@@ -108,5 +108,31 @@
     "Marcio Victorino, a professor at the University of Brasília, explains how to organise data and use it to make decisions. The book goes from databases to Python and data science. It is for students and professionals in any field. In Portuguese."
    ]
   }
+ },
+ {
+  "id": 4,
+  "tema": "IA no serviço público",
+  "titulo": "Testar também serve para mudar de rota",
+  "texto": "A França testou o assistente de IA Albert em 48 postos de atendimento ao cidadão. Em janeiro de 2026, decidiu não generalizar a ferramenta na forma atual, e seguiu com outros projetos.",
+  "fontes": [
+   {
+    "autor": "AFP",
+    "obra": "DINUM : Albert, l’outil d’IA générative, ne sera pas généralisé",
+    "veiculo": "Weka, 12/01/2026",
+    "url": "https://www.weka.fr/actualite/administration/article/albert-l-outil-d-ia-generative-experimente-a-france-services-ne-sera-pas-generalise-209194/"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "L’IA dans le service public",
+    "Tester sert aussi à changer de cap",
+    "La France a testé l’assistant d’IA Albert dans 48 points d’accueil du public. En janvier 2026, elle a décidé de ne pas généraliser l’outil sous sa forme actuelle et a poursuivi d’autres projets."
+   ],
+   "en": [
+    "AI in public service",
+    "Testing also helps you change course",
+    "France tested the AI assistant Albert in 48 citizen service points. In January 2026, it decided not to roll out the tool in its current form, and moved on with other projects."
+   ]
+  }
  }
 ]
