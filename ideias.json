@@ -56,5 +56,31 @@
     "In 2019, ministers from 40 countries, Brazil among them, adopted an OECD declaration on public sector innovation. It has five principles, from training public servants to new partnerships."
    ]
   }
+ },
+ {
+  "id": 3,
+  "tema": "IA no serviço público",
+  "titulo": "O que os governos fazem com a IA",
+  "texto": "A OCDE analisou 200 usos de inteligência artificial em 11 funções de governo. O objetivo mais comum, em 57% dos casos, é automatizar, simplificar ou adaptar processos e serviços.",
+  "fontes": [
+   {
+    "autor": "OCDE",
+    "obra": "Governing with Artificial Intelligence: The State of Play and Way Forward in Core Government Functions",
+    "veiculo": "OECD Publishing, 2025",
+    "url": "https://doi.org/10.1787/795de142-en"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "L’IA dans le service public",
+    "Ce que les gouvernements font de l’IA",
+    "L’OCDE a analysé 200 usages de l’intelligence artificielle dans 11 fonctions de l’État. L’objectif le plus fréquent, dans 57 % des cas, est d’automatiser, de simplifier ou d’adapter des processus et des services."
+   ],
+   "en": [
+    "AI in public service",
+    "What governments do with AI",
+    "The OECD analysed 200 uses of artificial intelligence across 11 government functions. The most common aim, in 57% of cases, is to automate, streamline or tailor processes and services."
+   ]
+  }
  }
 ]
