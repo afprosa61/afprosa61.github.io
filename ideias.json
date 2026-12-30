@@ -82,5 +82,31 @@
     "The OECD analysed 200 uses of artificial intelligence across 11 government functions. The most common aim, in 57% of cases, is to automate, streamline or tailor processes and services."
    ]
   }
+ },
+ {
+  "id": 3.4,
+  "tema": "Dica de leitura",
+  "titulo": "Ler dados não é só para quem é da área de TI",
+  "texto": "Marcio Victorino, professor da UnB, explica como organizar dados e usá-los para decidir. O livro vai dos bancos de dados ao Python e à ciência de dados. É para estudantes e profissionais de qualquer área.",
+  "fontes": [
+   {
+    "autor": "Marcio Victorino",
+    "obra": "Alfabetização de dados: compreenda, organize e interprete os dados do seu negócio",
+    "veiculo": "Casa do Código, 2024",
+    "url": "https://www.amazon.com.br/dp/B0DKG8K2ZC"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Conseil de lecture",
+    "Lire les données n’est pas réservé aux informaticiens",
+    "Marcio Victorino, professeur à l’Université de Brasília, explique comment organiser les données et s’en servir pour décider. Le livre va des bases de données à Python et à la science des données. Il s’adresse aux étudiants et aux professionnels de tous les domaines. En portugais."
+   ],
+   "en": [
+    "Reading tip",
+    "Reading data is not just for IT people",
+    "Marcio Victorino, a professor at the University of Brasília, explains how to organise data and use it to make decisions. The book goes from databases to Python and data science. It is for students and professionals in any field. In Portuguese."
+   ]
+  }
  }
 ]
