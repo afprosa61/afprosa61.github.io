@@ -160,5 +160,31 @@
     "On Challenge.gov, United States government agencies post problems and invite outsiders to propose solutions. The idea of open innovation, born in companies, has reached the State."
    ]
   }
+ },
+ {
+  "id": 5.5,
+  "tema": "Dica de leitura",
+  "titulo": "Quem são os laboratórios de inovação do governo?",
+  "texto": "A pesquisa de Hironobu Sano mapeou 43 laboratórios no setor público brasileiro e analisou 13 de perto. Mostra como surgem, o que fazem e o que os limita. São 45 páginas, com acesso gratuito.",
+  "fontes": [
+   {
+    "autor": "Hironobu Sano",
+    "obra": "Laboratórios de inovação no setor público: mapeamento e diagnóstico de experiências nacionais",
+    "veiculo": "Cadernos Enap, 69, Brasília, Enap, 2020",
+    "url": "https://repositorio.enap.gov.br/handle/1/5112"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Conseil de lecture",
+    "Qui sont les laboratoires d’innovation publique au Brésil ?",
+    "L’étude de Hironobu Sano a recensé 43 laboratoires dans le secteur public brésilien et en a analysé 13 de près. Elle montre comment ils naissent, ce qu’ils font et ce qui les limite. 45 pages, en accès libre."
+   ],
+   "en": [
+    "Reading tip",
+    "Who are Brazil’s government innovation labs?",
+    "Hironobu Sano’s study mapped 43 labs in the Brazilian public sector and looked closely at 13. It shows how they start, what they do and what limits them. 45 pages, free to access."
+   ]
+  }
  }
 ]
