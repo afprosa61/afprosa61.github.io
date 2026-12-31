@@ -574,5 +574,5 @@ L='fr';
 draw();
 }</script>
 <script>(()=>{const H='https://afprosa61.goatcounter.com',n=navigator;if(!/github\.io$/.test(location.hostname)||n.webdriver)return;
-new Image().src=H+'/count?p='+encodeURIComponent(location.pathname)+'&t='+encodeURIComponent(document.title)+'&r='+encodeURIComponent(document.referrer)+'&s='+screen.width+'&rnd='+Math.random().toString(36).slice(2);
-fetch(H+'/counter/TOTAL.json').then(r=>r.ok?r.json():0).then(d=>{const v=d?+String(d.count).replace(/\D/g,''):0;if(v>0){const e=document.getElementById('vis');e.textContent=v.toLocaleString('fr')+' visites';e.hidden=false}}).catch(()=>{})})()</script></body></html>
+new Image().src=H+'/count?p='+encodeURIComponent(location.pathname.replace(/index\.html$/,''))+'&t='+encodeURIComponent(document.title)+'&r='+encodeURIComponent(document.referrer)+'&s='+screen.width+'&rnd='+Math.random().toString(36).slice(2);
+Promise.all(["/", "/en.html", "/fr.html"].map(p=>fetch(H+'/counter/'+encodeURIComponent(p)+'.json').then(r=>r.ok?r.json():0).then(d=>d?+String(d.count).replace(/\D/g,''):0).catch(()=>0))).then(a=>{const v=a.reduce((x,y)=>x+y,0);if(v>0){const e=document.getElementById('vis');e.textContent=v.toLocaleString('fr')+' visites';e.hidden=false}})})()</script></body></html>
