@@ -134,5 +134,31 @@
     "France tested the AI assistant Albert in 48 citizen service points. In January 2026, it decided not to roll out the tool in its current form, and moved on with other projects."
    ]
   }
+ },
+ {
+  "id": 5,
+  "tema": "Inovação aberta",
+  "titulo": "Um desafio público, muitas cabeças",
+  "texto": "No Challenge.gov, órgãos do governo dos Estados Unidos publicam problemas e convidam pessoas de fora a propor soluções. A ideia de inovação aberta, criada nas empresas, chegou ao Estado.",
+  "fontes": [
+   {
+    "autor": "Ines Mergel e Kevin C. Desouza",
+    "obra": "Implementing Open Innovation in the Public Sector: The Case of Challenge.gov",
+    "veiculo": "Public Administration Review, v. 73, n. 6, p. 882-890, 2013",
+    "url": "https://doi.org/10.1111/puar.12141"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Innovation ouverte",
+    "Un défi public, de nombreux regards",
+    "Sur Challenge.gov, des administrations des États-Unis publient des problèmes et invitent des personnes extérieures à proposer des solutions. L’idée d’innovation ouverte, née dans les entreprises, a gagné l’État."
+   ],
+   "en": [
+    "Open innovation",
+    "One public challenge, many minds",
+    "On Challenge.gov, United States government agencies post problems and invite outsiders to propose solutions. The idea of open innovation, born in companies, has reached the State."
+   ]
+  }
  }
 ]
