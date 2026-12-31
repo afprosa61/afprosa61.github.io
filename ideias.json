@@ -186,5 +186,31 @@
     "Hironobu Sano’s study mapped 43 labs in the Brazilian public sector and looked closely at 13. It shows how they start, what they do and what limits them. 45 pages, free to access."
    ]
   }
+ },
+ {
+  "id": 6,
+  "tema": "Leitura",
+  "titulo": "Para entender a inovação no governo brasileiro",
+  "texto": "Teoria, tendências e casos do governo federal em um só livro. A coletânea do Ipea e da Enap reúne pesquisadores e servidores da Rede InovaGov, em 266 páginas, com acesso gratuito.",
+  "fontes": [
+   {
+    "autor": "Pedro Cavalcante, Marizaura Camões, Bruno Cunha e Willber Severo (orgs.)",
+    "obra": "Inovação no setor público: teoria, tendências e casos no Brasil",
+    "veiculo": "Ipea e Enap, 2017",
+    "url": "https://repositorio.enap.gov.br/handle/1/2989"
+   }
+  ],
+  "i18n": {
+   "fr": [
+    "Lecture",
+    "Comprendre l’innovation dans l’État brésilien",
+    "Théorie, tendances et cas du gouvernement fédéral en un seul livre. Ce recueil de l’Ipea et de l’Enap réunit des chercheurs et des agents publics du réseau InovaGov, en 266 pages, en accès libre."
+   ],
+   "en": [
+    "Reading",
+    "Understanding innovation in Brazilian government",
+    "Theory, trends and federal government cases in a single book. This collection by Ipea and Enap brings together researchers and public servants from the InovaGov network, in 266 pages, free to access."
+   ]
+  }
  }
 ]
